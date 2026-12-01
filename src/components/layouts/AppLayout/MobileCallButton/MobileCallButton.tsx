@@ -6,17 +6,17 @@ import { Button } from "@/components/ui/button";
 const MobileCallButton: FC = () => {
   return (
     <Button
-      className="fixed inset-x-4 bottom-3 z-50 p-2 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:hidden"
-      variant="primaryFilled"
       asChild
+      variant="primaryFilled"
+      className="fixed inset-x-4 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-50 h-14 rounded-full p-0 shadow-lg md:hidden"
     >
       <a
         href="tel:+380667900090"
         aria-label="Зателефонувати"
-        className="flex items-center justify-center gap-4 rounded-full py-2 text-white shadow-lg"
+        className="flex items-center justify-center gap-4 text-white"
       >
         <Phone className="size-4.75 fill-current" />
-        <span className="h-5 w-px bg-white/40" />{" "}
+        <span className="h-5 w-px bg-white/40" />
         <span className="font-medium -mb-0.5">Зателефонувати</span>
       </a>
     </Button>
