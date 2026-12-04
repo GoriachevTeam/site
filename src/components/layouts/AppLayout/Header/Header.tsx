@@ -84,7 +84,7 @@ const Header: FC = () => {
                 alt="logo"
               />
             </Link>
-            <Button variant="primaryFilled" asChild>
+            {/* <Button variant="primaryFilled" asChild>
               <a
                 href="tel:+380667900090"
                 aria-label="Зателефонувати"
@@ -92,6 +92,20 @@ const Header: FC = () => {
               >
                 <Phone className="size-5" />
               </a>
+            </Button> */}
+            <Button variant="primaryFilled" asChild>
+              <div className="relative mx-auto flex size-10 shrink-0 items-center justify-center rounded-full transition-colors duration-300 md:hidden">
+                <Phone
+                  className="pointer-events-none size-5"
+                  aria-hidden="true"
+                />
+                <a
+                  href="tel:+380667900090"
+                  aria-label="Зателефонувати"
+                  suppressHydrationWarning
+                  className="absolute inset-0 overflow-hidden rounded-full text-[0px] leading-[0] text-transparent focus-visible:outline-2 focus-visible:outline-offset-2"
+                />
+              </div>
             </Button>
           </div>
           <nav className="hidden lg:flex mr-auto ml-5">
